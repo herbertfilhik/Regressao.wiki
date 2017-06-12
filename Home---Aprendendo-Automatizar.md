@@ -7,5 +7,6 @@ Jenkins
 Git
 ---
 
-https://cucumber.io/docs/reference/jvm
-http://toolsqa.com/cucumber/cucumber-tutorial/
+# https://cucumber.io/docs/reference/jvm
+
+# http://toolsqa.com/cucumber/cucumber-tutorial/
