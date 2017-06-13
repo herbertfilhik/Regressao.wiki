@@ -15,6 +15,10 @@ https://cucumber.io/docs/reference/jvm
 
 http://toolsqa.com/cucumber/cucumber-tutorial/
 
+---Selenium
+
+http://toolsqa.com/selenium-tutorial/
+
 ---Jenkins
 
 http://blog.caelum.com.br/integracao-continua-de-projeto-java-com-jenkins/
